@@ -87,6 +87,14 @@ func (o UniversePagedQuerySpec) MarshalJSON() ([]byte, error) {
 
 func (o UniversePagedQuerySpec) ToMap() (map[string]interface{}, error) {
 	toSerialize := map[string]interface{}{}
+	serializedPaginationSpec, errPaginationSpec := json.Marshal(o.PaginationSpec)
+	if errPaginationSpec != nil {
+		return map[string]interface{}{}, errPaginationSpec
+	}
+	errPaginationSpec = json.Unmarshal([]byte(serializedPaginationSpec), &toSerialize)
+	if errPaginationSpec != nil {
+		return map[string]interface{}{}, errPaginationSpec
+	}
 	if !IsNil(o.Filter) {
 		toSerialize["filter"] = o.Filter
 	}

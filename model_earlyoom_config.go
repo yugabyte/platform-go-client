@@ -25,6 +25,7 @@ type EarlyoomConfig struct {
 	AvailMemoryTermPercent *int32  `json:"availMemoryTermPercent,omitempty"`
 	PreferPattern          *string `json:"preferPattern,omitempty"`
 	ReportInterval         *int32  `json:"reportInterval,omitempty"`
+	SigkillOnly            *bool   `json:"sigkillOnly,omitempty"`
 }
 
 // NewEarlyoomConfig instantiates a new EarlyoomConfig object
@@ -236,6 +237,38 @@ func (o *EarlyoomConfig) SetReportInterval(v int32) {
 	o.ReportInterval = &v
 }
 
+// GetSigkillOnly returns the SigkillOnly field value if set, zero value otherwise.
+func (o *EarlyoomConfig) GetSigkillOnly() bool {
+	if o == nil || IsNil(o.SigkillOnly) {
+		var ret bool
+		return ret
+	}
+	return *o.SigkillOnly
+}
+
+// GetSigkillOnlyOk returns a tuple with the SigkillOnly field value if set, nil otherwise
+// and a boolean to check if the value has been set.
+func (o *EarlyoomConfig) GetSigkillOnlyOk() (*bool, bool) {
+	if o == nil || IsNil(o.SigkillOnly) {
+		return nil, false
+	}
+	return o.SigkillOnly, true
+}
+
+// HasSigkillOnly returns a boolean if a field has been set.
+func (o *EarlyoomConfig) HasSigkillOnly() bool {
+	if o != nil && !IsNil(o.SigkillOnly) {
+		return true
+	}
+
+	return false
+}
+
+// SetSigkillOnly gets a reference to the given bool and assigns it to the SigkillOnly field.
+func (o *EarlyoomConfig) SetSigkillOnly(v bool) {
+	o.SigkillOnly = &v
+}
+
 func (o EarlyoomConfig) MarshalJSON() ([]byte, error) {
 	toSerialize, err := o.ToMap()
 	if err != nil {
@@ -263,6 +296,9 @@ func (o EarlyoomConfig) ToMap() (map[string]interface{}, error) {
 	}
 	if !IsNil(o.ReportInterval) {
 		toSerialize["reportInterval"] = o.ReportInterval
+	}
+	if !IsNil(o.SigkillOnly) {
+		toSerialize["sigkillOnly"] = o.SigkillOnly
 	}
 	return toSerialize, nil
 }

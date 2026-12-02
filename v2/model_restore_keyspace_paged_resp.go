@@ -84,6 +84,14 @@ func (o RestoreKeyspacePagedResp) MarshalJSON() ([]byte, error) {
 
 func (o RestoreKeyspacePagedResp) ToMap() (map[string]interface{}, error) {
 	toSerialize := map[string]interface{}{}
+	serializedPaginationResp, errPaginationResp := json.Marshal(o.PaginationResp)
+	if errPaginationResp != nil {
+		return map[string]interface{}{}, errPaginationResp
+	}
+	errPaginationResp = json.Unmarshal([]byte(serializedPaginationResp), &toSerialize)
+	if errPaginationResp != nil {
+		return map[string]interface{}{}, errPaginationResp
+	}
 	if !IsNil(o.Entities) {
 		toSerialize["entities"] = o.Entities
 	}
