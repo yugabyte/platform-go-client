@@ -10,6 +10,7 @@ Name | Type | Description | Notes
 **AvailMemoryTermPercent** | Pointer to **int32** |  | [optional] 
 **PreferPattern** | Pointer to **string** |  | [optional] 
 **ReportInterval** | Pointer to **int32** |  | [optional] 
+**SigkillOnly** | Pointer to **bool** |  | [optional] 
 
 ## Methods
 
@@ -179,6 +180,31 @@ SetReportInterval sets ReportInterval field to given value.
 `func (o *EarlyoomConfig) HasReportInterval() bool`
 
 HasReportInterval returns a boolean if a field has been set.
+
+### GetSigkillOnly
+
+`func (o *EarlyoomConfig) GetSigkillOnly() bool`
+
+GetSigkillOnly returns the SigkillOnly field if non-nil, zero value otherwise.
+
+### GetSigkillOnlyOk
+
+`func (o *EarlyoomConfig) GetSigkillOnlyOk() (*bool, bool)`
+
+GetSigkillOnlyOk returns a tuple with the SigkillOnly field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetSigkillOnly
+
+`func (o *EarlyoomConfig) SetSigkillOnly(v bool)`
+
+SetSigkillOnly sets SigkillOnly field to given value.
+
+### HasSigkillOnly
+
+`func (o *EarlyoomConfig) HasSigkillOnly() bool`
+
+HasSigkillOnly returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

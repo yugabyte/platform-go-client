@@ -34,6 +34,8 @@ type UniverseResp struct {
 	NodeExporterSidecarScraped *bool `json:"nodeExporterSidecarScraped,omitempty"`
 	// YugabyteDB Anywhere platform software version for this YBA instance
 	PlatformVersion *string `json:"platformVersion,omitempty"`
+	// YbaApi Internal. Whether the health check collects PSS for the postgres processes of this universe
+	PostgresPssCollected *bool `json:"postgresPssCollected,omitempty"`
 	// Price
 	PricePerHour *float64                 `json:"pricePerHour,omitempty"`
 	Resources    *UniverseResourceDetails `json:"resources,omitempty"`
@@ -324,6 +326,38 @@ func (o *UniverseResp) HasPlatformVersion() bool {
 // SetPlatformVersion gets a reference to the given string and assigns it to the PlatformVersion field.
 func (o *UniverseResp) SetPlatformVersion(v string) {
 	o.PlatformVersion = &v
+}
+
+// GetPostgresPssCollected returns the PostgresPssCollected field value if set, zero value otherwise.
+func (o *UniverseResp) GetPostgresPssCollected() bool {
+	if o == nil || IsNil(o.PostgresPssCollected) {
+		var ret bool
+		return ret
+	}
+	return *o.PostgresPssCollected
+}
+
+// GetPostgresPssCollectedOk returns a tuple with the PostgresPssCollected field value if set, nil otherwise
+// and a boolean to check if the value has been set.
+func (o *UniverseResp) GetPostgresPssCollectedOk() (*bool, bool) {
+	if o == nil || IsNil(o.PostgresPssCollected) {
+		return nil, false
+	}
+	return o.PostgresPssCollected, true
+}
+
+// HasPostgresPssCollected returns a boolean if a field has been set.
+func (o *UniverseResp) HasPostgresPssCollected() bool {
+	if o != nil && !IsNil(o.PostgresPssCollected) {
+		return true
+	}
+
+	return false
+}
+
+// SetPostgresPssCollected gets a reference to the given bool and assigns it to the PostgresPssCollected field.
+func (o *UniverseResp) SetPostgresPssCollected(v bool) {
+	o.PostgresPssCollected = &v
 }
 
 // GetPricePerHour returns the PricePerHour field value if set, zero value otherwise.
@@ -679,6 +713,9 @@ func (o UniverseResp) ToMap() (map[string]interface{}, error) {
 	}
 	if !IsNil(o.PlatformVersion) {
 		toSerialize["platformVersion"] = o.PlatformVersion
+	}
+	if !IsNil(o.PostgresPssCollected) {
+		toSerialize["postgresPssCollected"] = o.PostgresPssCollected
 	}
 	if !IsNil(o.PricePerHour) {
 		toSerialize["pricePerHour"] = o.PricePerHour

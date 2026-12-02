@@ -14313,6 +14313,7 @@ components:
           reportInterval: 9
           preferPattern: preferPattern
           availMemoryKillKb: 5
+          sigkillOnly: true
           availMemoryTermKb: 2
           availMemoryTermPercent: 7
         perProviderConfig:
@@ -14322,6 +14323,7 @@ components:
               reportInterval: 9
               preferPattern: preferPattern
               availMemoryKillKb: 5
+              sigkillOnly: true
               availMemoryTermKb: 2
               availMemoryTermPercent: 7
             earlyoomEnabled: true
@@ -16644,6 +16646,7 @@ components:
             reportInterval: 9
             preferPattern: preferPattern
             availMemoryKillKb: 5
+            sigkillOnly: true
             availMemoryTermKb: 2
             availMemoryTermPercent: 7
           perProviderConfig:
@@ -16653,6 +16656,7 @@ components:
                 reportInterval: 9
                 preferPattern: preferPattern
                 availMemoryKillKb: 5
+                sigkillOnly: true
                 availMemoryTermKb: 2
                 availMemoryTermPercent: 7
               earlyoomEnabled: true
@@ -24497,15 +24501,15 @@ components:
             rolling upgrade
           type: boolean
         sleepAfterMasterRestartMillis:
-          description: "Wait after each master restart, in ms. When not set, YBA uses\
-            \ the value stored with the universe, or the runtime config when none\
-            \ is stored."
+          description: "Used only by upgrade tasks. Wait after each master restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         sleepAfterTServerRestartMillis:
-          description: "Wait after each tserver restart, in ms. When not set, YBA\
-            \ uses the value stored with the universe, or the runtime config when\
-            \ none is stored."
+          description: "Used only by upgrade tasks. Wait after each tserver restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         softwareUpgradeState:
@@ -26685,15 +26689,15 @@ components:
           format: int64
           type: integer
         sleepAfterMasterRestartMillis:
-          description: "Wait after each master restart, in ms. When not set, YBA uses\
-            \ the value stored with the universe, or the runtime config when none\
-            \ is stored."
+          description: "Used only by upgrade tasks. Wait after each master restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         sleepAfterTServerRestartMillis:
-          description: "Wait after each tserver restart, in ms. When not set, YBA\
-            \ uses the value stored with the universe, or the runtime config when\
-            \ none is stored."
+          description: "Used only by upgrade tasks. Wait after each tserver restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         sourceXClusterConfigs:
@@ -27617,15 +27621,15 @@ components:
           format: int64
           type: integer
         sleepAfterMasterRestartMillis:
-          description: "Wait after each master restart, in ms. When not set, YBA uses\
-            \ the value stored with the universe, or the runtime config when none\
-            \ is stored."
+          description: "Used only by upgrade tasks. Wait after each master restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         sleepAfterTServerRestartMillis:
-          description: "Wait after each tserver restart, in ms. When not set, YBA\
-            \ uses the value stored with the universe, or the runtime config when\
-            \ none is stored."
+          description: "Used only by upgrade tasks. Wait after each tserver restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         sourceXClusterConfigs:
@@ -28098,15 +28102,15 @@ components:
           description: S3 bucket URL
           type: string
         sleepAfterMasterRestartMillis:
-          description: "Wait after each master restart, in ms. When not set, YBA uses\
-            \ the value stored with the universe, or the runtime config when none\
-            \ is stored."
+          description: "Used only by upgrade tasks. Wait after each master restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         sleepAfterTServerRestartMillis:
-          description: "Wait after each tserver restart, in ms. When not set, YBA\
-            \ uses the value stored with the universe, or the runtime config when\
-            \ none is stored."
+          description: "Used only by upgrade tasks. Wait after each tserver restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         sourceXClusterConfigs:
@@ -28760,6 +28764,7 @@ components:
             reportInterval: 9
             preferPattern: preferPattern
             availMemoryKillKb: 5
+            sigkillOnly: true
             availMemoryTermKb: 2
             availMemoryTermPercent: 7
           perProviderConfig:
@@ -28769,6 +28774,7 @@ components:
                 reportInterval: 9
                 preferPattern: preferPattern
                 availMemoryKillKb: 5
+                sigkillOnly: true
                 availMemoryTermKb: 2
                 availMemoryTermPercent: 7
               earlyoomEnabled: true
@@ -36568,15 +36574,15 @@ components:
             rolling upgrade
           type: boolean
         sleepAfterMasterRestartMillis:
-          description: "Wait after each master restart, in ms. When not set, YBA uses\
-            \ the value stored with the universe, or the runtime config when none\
-            \ is stored."
+          description: "Used only by upgrade tasks. Wait after each master restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         sleepAfterTServerRestartMillis:
-          description: "Wait after each tserver restart, in ms. When not set, YBA\
-            \ uses the value stored with the universe, or the runtime config when\
-            \ none is stored."
+          description: "Used only by upgrade tasks. Wait after each tserver restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         softwareUpgradeState:
@@ -37356,15 +37362,15 @@ components:
           description: YbaApi Internal. Run only prechecks during task run
           type: boolean
         sleepAfterMasterRestartMillis:
-          description: "Wait after each master restart, in ms. When not set, YBA uses\
-            \ the value stored with the universe, or the runtime config when none\
-            \ is stored."
+          description: "Used only by upgrade tasks. Wait after each master restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         sleepAfterTServerRestartMillis:
-          description: "Wait after each tserver restart, in ms. When not set, YBA\
-            \ uses the value stored with the universe, or the runtime config when\
-            \ none is stored."
+          description: "Used only by upgrade tasks. Wait after each tserver restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         sourceXClusterConfigs:
@@ -39925,15 +39931,15 @@ components:
           description: YbaApi Internal. Run only prechecks during task run
           type: boolean
         sleepAfterMasterRestartMillis:
-          description: "Wait after each master restart, in ms. When not set, YBA uses\
-            \ the value stored with the universe, or the runtime config when none\
-            \ is stored."
+          description: "Used only by upgrade tasks. Wait after each master restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         sleepAfterTServerRestartMillis:
-          description: "Wait after each tserver restart, in ms. When not set, YBA\
-            \ uses the value stored with the universe, or the runtime config when\
-            \ none is stored."
+          description: "Used only by upgrade tasks. Wait after each tserver restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         sourceXClusterConfigs:
@@ -41760,6 +41766,7 @@ components:
         reportInterval: 9
         preferPattern: preferPattern
         availMemoryKillKb: 5
+        sigkillOnly: true
         availMemoryTermKb: 2
         availMemoryTermPercent: 7
       properties:
@@ -41780,6 +41787,8 @@ components:
         reportInterval:
           format: int32
           type: integer
+        sigkillOnly:
+          type: boolean
       type: object
     EditAccessKeyRotationScheduleParams:
       example:
@@ -42065,6 +42074,7 @@ components:
             reportInterval: 9
             preferPattern: preferPattern
             availMemoryKillKb: 5
+            sigkillOnly: true
             availMemoryTermKb: 2
             availMemoryTermPercent: 7
           perProviderConfig:
@@ -42074,6 +42084,7 @@ components:
                 reportInterval: 9
                 preferPattern: preferPattern
                 availMemoryKillKb: 5
+                sigkillOnly: true
                 availMemoryTermKb: 2
                 availMemoryTermPercent: 7
               earlyoomEnabled: true
@@ -49868,15 +49879,15 @@ components:
             rolling upgrade
           type: boolean
         sleepAfterMasterRestartMillis:
-          description: "Wait after each master restart, in ms. When not set, YBA uses\
-            \ the value stored with the universe, or the runtime config when none\
-            \ is stored."
+          description: "Used only by upgrade tasks. Wait after each master restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         sleepAfterTServerRestartMillis:
-          description: "Wait after each tserver restart, in ms. When not set, YBA\
-            \ uses the value stored with the universe, or the runtime config when\
-            \ none is stored."
+          description: "Used only by upgrade tasks. Wait after each tserver restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         softwareUpgradeState:
@@ -50568,6 +50579,7 @@ components:
             reportInterval: 9
             preferPattern: preferPattern
             availMemoryKillKb: 5
+            sigkillOnly: true
             availMemoryTermKb: 2
             availMemoryTermPercent: 7
           perProviderConfig:
@@ -50577,6 +50589,7 @@ components:
                 reportInterval: 9
                 preferPattern: preferPattern
                 availMemoryKillKb: 5
+                sigkillOnly: true
                 availMemoryTermKb: 2
                 availMemoryTermPercent: 7
               earlyoomEnabled: true
@@ -58378,15 +58391,15 @@ components:
             rolling upgrade
           type: boolean
         sleepAfterMasterRestartMillis:
-          description: "Wait after each master restart, in ms. When not set, YBA uses\
-            \ the value stored with the universe, or the runtime config when none\
-            \ is stored."
+          description: "Used only by upgrade tasks. Wait after each master restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         sleepAfterTServerRestartMillis:
-          description: "Wait after each tserver restart, in ms. When not set, YBA\
-            \ uses the value stored with the universe, or the runtime config when\
-            \ none is stored."
+          description: "Used only by upgrade tasks. Wait after each tserver restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         softwareUpgradeState:
@@ -59823,6 +59836,7 @@ components:
             reportInterval: 9
             preferPattern: preferPattern
             availMemoryKillKb: 5
+            sigkillOnly: true
             availMemoryTermKb: 2
             availMemoryTermPercent: 7
           perProviderConfig:
@@ -59832,6 +59846,7 @@ components:
                 reportInterval: 9
                 preferPattern: preferPattern
                 availMemoryKillKb: 5
+                sigkillOnly: true
                 availMemoryTermKb: 2
                 availMemoryTermPercent: 7
               earlyoomEnabled: true
@@ -67632,15 +67647,15 @@ components:
             rolling upgrade
           type: boolean
         sleepAfterMasterRestartMillis:
-          description: "Wait after each master restart, in ms. When not set, YBA uses\
-            \ the value stored with the universe, or the runtime config when none\
-            \ is stored."
+          description: "Used only by upgrade tasks. Wait after each master restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         sleepAfterTServerRestartMillis:
-          description: "Wait after each tserver restart, in ms. When not set, YBA\
-            \ uses the value stored with the universe, or the runtime config when\
-            \ none is stored."
+          description: "Used only by upgrade tasks. Wait after each tserver restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         softwareUpgradeState:
@@ -68233,6 +68248,7 @@ components:
             reportInterval: 9
             preferPattern: preferPattern
             availMemoryKillKb: 5
+            sigkillOnly: true
             availMemoryTermKb: 2
             availMemoryTermPercent: 7
           perProviderConfig:
@@ -68242,6 +68258,7 @@ components:
                 reportInterval: 9
                 preferPattern: preferPattern
                 availMemoryKillKb: 5
+                sigkillOnly: true
                 availMemoryTermKb: 2
                 availMemoryTermPercent: 7
               earlyoomEnabled: true
@@ -76036,15 +76053,15 @@ components:
             rolling upgrade
           type: boolean
         sleepAfterMasterRestartMillis:
-          description: "Wait after each master restart, in ms. When not set, YBA uses\
-            \ the value stored with the universe, or the runtime config when none\
-            \ is stored."
+          description: "Used only by upgrade tasks. Wait after each master restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         sleepAfterTServerRestartMillis:
-          description: "Wait after each tserver restart, in ms. When not set, YBA\
-            \ uses the value stored with the universe, or the runtime config when\
-            \ none is stored."
+          description: "Used only by upgrade tasks. Wait after each tserver restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         softwareUpgradeState:
@@ -78702,15 +78719,15 @@ components:
           format: int64
           type: integer
         sleepAfterMasterRestartMillis:
-          description: "Wait after each master restart, in ms. When not set, YBA uses\
-            \ the value stored with the universe, or the runtime config when none\
-            \ is stored."
+          description: "Used only by upgrade tasks. Wait after each master restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         sleepAfterTServerRestartMillis:
-          description: "Wait after each tserver restart, in ms. When not set, YBA\
-            \ uses the value stored with the universe, or the runtime config when\
-            \ none is stored."
+          description: "Used only by upgrade tasks. Wait after each tserver restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         sourceXClusterConfigs:
@@ -81060,6 +81077,7 @@ components:
           reportInterval: 9
           preferPattern: preferPattern
           availMemoryKillKb: 5
+          sigkillOnly: true
           availMemoryTermKb: 2
           availMemoryTermPercent: 7
         earlyoomEnabled: true
@@ -83471,6 +83489,7 @@ components:
             reportInterval: 9
             preferPattern: preferPattern
             availMemoryKillKb: 5
+            sigkillOnly: true
             availMemoryTermKb: 2
             availMemoryTermPercent: 7
           perProviderConfig:
@@ -83480,6 +83499,7 @@ components:
                 reportInterval: 9
                 preferPattern: preferPattern
                 availMemoryKillKb: 5
+                sigkillOnly: true
                 availMemoryTermKb: 2
                 availMemoryTermPercent: 7
               earlyoomEnabled: true
@@ -91282,15 +91302,15 @@ components:
             rolling upgrade
           type: boolean
         sleepAfterMasterRestartMillis:
-          description: "Wait after each master restart, in ms. When not set, YBA uses\
-            \ the value stored with the universe, or the runtime config when none\
-            \ is stored."
+          description: "Used only by upgrade tasks. Wait after each master restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         sleepAfterTServerRestartMillis:
-          description: "Wait after each tserver restart, in ms. When not set, YBA\
-            \ uses the value stored with the universe, or the runtime config when\
-            \ none is stored."
+          description: "Used only by upgrade tasks. Wait after each tserver restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         softwareUpgradeState:
@@ -91820,6 +91840,7 @@ components:
             reportInterval: 9
             preferPattern: preferPattern
             availMemoryKillKb: 5
+            sigkillOnly: true
             availMemoryTermKb: 2
             availMemoryTermPercent: 7
           perProviderConfig:
@@ -91829,6 +91850,7 @@ components:
                 reportInterval: 9
                 preferPattern: preferPattern
                 availMemoryKillKb: 5
+                sigkillOnly: true
                 availMemoryTermKb: 2
                 availMemoryTermPercent: 7
               earlyoomEnabled: true
@@ -99622,15 +99644,15 @@ components:
             rolling upgrade
           type: boolean
         sleepAfterMasterRestartMillis:
-          description: "Wait after each master restart, in ms. When not set, YBA uses\
-            \ the value stored with the universe, or the runtime config when none\
-            \ is stored."
+          description: "Used only by upgrade tasks. Wait after each master restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         sleepAfterTServerRestartMillis:
-          description: "Wait after each tserver restart, in ms. When not set, YBA\
-            \ uses the value stored with the universe, or the runtime config when\
-            \ none is stored."
+          description: "Used only by upgrade tasks. Wait after each tserver restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         softwareUpgradeState:
@@ -100938,6 +100960,7 @@ components:
             reportInterval: 9
             preferPattern: preferPattern
             availMemoryKillKb: 5
+            sigkillOnly: true
             availMemoryTermKb: 2
             availMemoryTermPercent: 7
           perProviderConfig:
@@ -100947,6 +100970,7 @@ components:
                 reportInterval: 9
                 preferPattern: preferPattern
                 availMemoryKillKb: 5
+                sigkillOnly: true
                 availMemoryTermKb: 2
                 availMemoryTermPercent: 7
               earlyoomEnabled: true
@@ -108751,15 +108775,15 @@ components:
             rolling upgrade
           type: boolean
         sleepAfterMasterRestartMillis:
-          description: "Wait after each master restart, in ms. When not set, YBA uses\
-            \ the value stored with the universe, or the runtime config when none\
-            \ is stored."
+          description: "Used only by upgrade tasks. Wait after each master restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         sleepAfterTServerRestartMillis:
-          description: "Wait after each tserver restart, in ms. When not set, YBA\
-            \ uses the value stored with the universe, or the runtime config when\
-            \ none is stored."
+          description: "Used only by upgrade tasks. Wait after each tserver restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         softwareUpgradeState:
@@ -109462,6 +109486,7 @@ components:
             reportInterval: 9
             preferPattern: preferPattern
             availMemoryKillKb: 5
+            sigkillOnly: true
             availMemoryTermKb: 2
             availMemoryTermPercent: 7
           perProviderConfig:
@@ -109471,6 +109496,7 @@ components:
                 reportInterval: 9
                 preferPattern: preferPattern
                 availMemoryKillKb: 5
+                sigkillOnly: true
                 availMemoryTermKb: 2
                 availMemoryTermPercent: 7
               earlyoomEnabled: true
@@ -117264,15 +117290,15 @@ components:
             rolling upgrade
           type: boolean
         sleepAfterMasterRestartMillis:
-          description: "Wait after each master restart, in ms. When not set, YBA uses\
-            \ the value stored with the universe, or the runtime config when none\
-            \ is stored."
+          description: "Used only by upgrade tasks. Wait after each master restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         sleepAfterTServerRestartMillis:
-          description: "Wait after each tserver restart, in ms. When not set, YBA\
-            \ uses the value stored with the universe, or the runtime config when\
-            \ none is stored."
+          description: "Used only by upgrade tasks. Wait after each tserver restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         softwareUpgradeState:
@@ -118208,15 +118234,15 @@ components:
           description: YbaApi Internal. Run only prechecks during task run
           type: boolean
         sleepAfterMasterRestartMillis:
-          description: "Wait after each master restart, in ms. When not set, YBA uses\
-            \ the value stored with the universe, or the runtime config when none\
-            \ is stored."
+          description: "Used only by upgrade tasks. Wait after each master restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         sleepAfterTServerRestartMillis:
-          description: "Wait after each tserver restart, in ms. When not set, YBA\
-            \ uses the value stored with the universe, or the runtime config when\
-            \ none is stored."
+          description: "Used only by upgrade tasks. Wait after each tserver restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         sourceXClusterConfigs:
@@ -118917,15 +118943,15 @@ components:
           description: YbaApi Internal. Run only prechecks during task run
           type: boolean
         sleepAfterMasterRestartMillis:
-          description: "Wait after each master restart, in ms. When not set, YBA uses\
-            \ the value stored with the universe, or the runtime config when none\
-            \ is stored."
+          description: "Used only by upgrade tasks. Wait after each master restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         sleepAfterTServerRestartMillis:
-          description: "Wait after each tserver restart, in ms. When not set, YBA\
-            \ uses the value stored with the universe, or the runtime config when\
-            \ none is stored."
+          description: "Used only by upgrade tasks. Wait after each tserver restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         sourceXClusterConfigs:
@@ -119258,6 +119284,7 @@ components:
             reportInterval: 9
             preferPattern: preferPattern
             availMemoryKillKb: 5
+            sigkillOnly: true
             availMemoryTermKb: 2
             availMemoryTermPercent: 7
           perProviderConfig:
@@ -119267,6 +119294,7 @@ components:
                 reportInterval: 9
                 preferPattern: preferPattern
                 availMemoryKillKb: 5
+                sigkillOnly: true
                 availMemoryTermKb: 2
                 availMemoryTermPercent: 7
               earlyoomEnabled: true
@@ -127061,15 +127089,15 @@ components:
             rolling upgrade
           type: boolean
         sleepAfterMasterRestartMillis:
-          description: "Wait after each master restart, in ms. When not set, YBA uses\
-            \ the value stored with the universe, or the runtime config when none\
-            \ is stored."
+          description: "Used only by upgrade tasks. Wait after each master restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         sleepAfterTServerRestartMillis:
-          description: "Wait after each tserver restart, in ms. When not set, YBA\
-            \ uses the value stored with the universe, or the runtime config when\
-            \ none is stored."
+          description: "Used only by upgrade tasks. Wait after each tserver restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         softwareUpgradeState:
@@ -129948,6 +129976,7 @@ components:
             reportInterval: 9
             preferPattern: preferPattern
             availMemoryKillKb: 5
+            sigkillOnly: true
             availMemoryTermKb: 2
             availMemoryTermPercent: 7
           perProviderConfig:
@@ -129957,6 +129986,7 @@ components:
                 reportInterval: 9
                 preferPattern: preferPattern
                 availMemoryKillKb: 5
+                sigkillOnly: true
                 availMemoryTermKb: 2
                 availMemoryTermPercent: 7
               earlyoomEnabled: true
@@ -137760,15 +137790,15 @@ components:
             rolling upgrade
           type: boolean
         sleepAfterMasterRestartMillis:
-          description: "Wait after each master restart, in ms. When not set, YBA uses\
-            \ the value stored with the universe, or the runtime config when none\
-            \ is stored."
+          description: "Used only by upgrade tasks. Wait after each master restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         sleepAfterTServerRestartMillis:
-          description: "Wait after each tserver restart, in ms. When not set, YBA\
-            \ uses the value stored with the universe, or the runtime config when\
-            \ none is stored."
+          description: "Used only by upgrade tasks. Wait after each tserver restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         softwareUpgradeState:
@@ -138913,6 +138943,7 @@ components:
             reportInterval: 9
             preferPattern: preferPattern
             availMemoryKillKb: 5
+            sigkillOnly: true
             availMemoryTermKb: 2
             availMemoryTermPercent: 7
           perProviderConfig:
@@ -138922,6 +138953,7 @@ components:
                 reportInterval: 9
                 preferPattern: preferPattern
                 availMemoryKillKb: 5
+                sigkillOnly: true
                 availMemoryTermKb: 2
                 availMemoryTermPercent: 7
               earlyoomEnabled: true
@@ -146715,15 +146747,15 @@ components:
             rolling upgrade
           type: boolean
         sleepAfterMasterRestartMillis:
-          description: "Wait after each master restart, in ms. When not set, YBA uses\
-            \ the value stored with the universe, or the runtime config when none\
-            \ is stored."
+          description: "Used only by upgrade tasks. Wait after each master restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         sleepAfterTServerRestartMillis:
-          description: "Wait after each tserver restart, in ms. When not set, YBA\
-            \ uses the value stored with the universe, or the runtime config when\
-            \ none is stored."
+          description: "Used only by upgrade tasks. Wait after each tserver restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         softwareUpgradeState:
@@ -147496,15 +147528,15 @@ components:
           description: YbaApi Internal. Run only prechecks during task run
           type: boolean
         sleepAfterMasterRestartMillis:
-          description: "Wait after each master restart, in ms. When not set, YBA uses\
-            \ the value stored with the universe, or the runtime config when none\
-            \ is stored."
+          description: "Used only by upgrade tasks. Wait after each master restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         sleepAfterTServerRestartMillis:
-          description: "Wait after each tserver restart, in ms. When not set, YBA\
-            \ uses the value stored with the universe, or the runtime config when\
-            \ none is stored."
+          description: "Used only by upgrade tasks. Wait after each tserver restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         sourceXClusterConfigs:
@@ -148236,6 +148268,7 @@ components:
             reportInterval: 9
             preferPattern: preferPattern
             availMemoryKillKb: 5
+            sigkillOnly: true
             availMemoryTermKb: 2
             availMemoryTermPercent: 7
           perProviderConfig:
@@ -148245,6 +148278,7 @@ components:
                 reportInterval: 9
                 preferPattern: preferPattern
                 availMemoryKillKb: 5
+                sigkillOnly: true
                 availMemoryTermKb: 2
                 availMemoryTermPercent: 7
               earlyoomEnabled: true
@@ -156041,15 +156075,15 @@ components:
             rolling upgrade
           type: boolean
         sleepAfterMasterRestartMillis:
-          description: "Wait after each master restart, in ms. When not set, YBA uses\
-            \ the value stored with the universe, or the runtime config when none\
-            \ is stored."
+          description: "Used only by upgrade tasks. Wait after each master restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         sleepAfterTServerRestartMillis:
-          description: "Wait after each tserver restart, in ms. When not set, YBA\
-            \ uses the value stored with the universe, or the runtime config when\
-            \ none is stored."
+          description: "Used only by upgrade tasks. Wait after each tserver restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         softwareUpgradeState:
@@ -156575,6 +156609,7 @@ components:
             reportInterval: 9
             preferPattern: preferPattern
             availMemoryKillKb: 5
+            sigkillOnly: true
             availMemoryTermKb: 2
             availMemoryTermPercent: 7
           perProviderConfig:
@@ -156584,6 +156619,7 @@ components:
                 reportInterval: 9
                 preferPattern: preferPattern
                 availMemoryKillKb: 5
+                sigkillOnly: true
                 availMemoryTermKb: 2
                 availMemoryTermPercent: 7
               earlyoomEnabled: true
@@ -164383,15 +164419,15 @@ components:
             rolling upgrade
           type: boolean
         sleepAfterMasterRestartMillis:
-          description: "Wait after each master restart, in ms. When not set, YBA uses\
-            \ the value stored with the universe, or the runtime config when none\
-            \ is stored."
+          description: "Used only by upgrade tasks. Wait after each master restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         sleepAfterTServerRestartMillis:
-          description: "Wait after each tserver restart, in ms. When not set, YBA\
-            \ uses the value stored with the universe, or the runtime config when\
-            \ none is stored."
+          description: "Used only by upgrade tasks. Wait after each tserver restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         softwareUpgradeState:
@@ -165043,6 +165079,7 @@ components:
             reportInterval: 9
             preferPattern: preferPattern
             availMemoryKillKb: 5
+            sigkillOnly: true
             availMemoryTermKb: 2
             availMemoryTermPercent: 7
           perProviderConfig:
@@ -165052,6 +165089,7 @@ components:
                 reportInterval: 9
                 preferPattern: preferPattern
                 availMemoryKillKb: 5
+                sigkillOnly: true
                 availMemoryTermKb: 2
                 availMemoryTermPercent: 7
               earlyoomEnabled: true
@@ -172847,15 +172885,15 @@ components:
         setTxnTableWaitCountFlag:
           type: boolean
         sleepAfterMasterRestartMillis:
-          description: "Wait after each master restart, in ms. When not set, YBA uses\
-            \ the value stored with the universe, or the runtime config when none\
-            \ is stored."
+          description: "Used only by upgrade tasks. Wait after each master restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         sleepAfterTServerRestartMillis:
-          description: "Wait after each tserver restart, in ms. When not set, YBA\
-            \ uses the value stored with the universe, or the runtime config when\
-            \ none is stored."
+          description: "Used only by upgrade tasks. Wait after each tserver restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         softwareUpgradeState:
@@ -173356,6 +173394,7 @@ components:
             reportInterval: 9
             preferPattern: preferPattern
             availMemoryKillKb: 5
+            sigkillOnly: true
             availMemoryTermKb: 2
             availMemoryTermPercent: 7
           perProviderConfig:
@@ -173365,6 +173404,7 @@ components:
                 reportInterval: 9
                 preferPattern: preferPattern
                 availMemoryKillKb: 5
+                sigkillOnly: true
                 availMemoryTermKb: 2
                 availMemoryTermPercent: 7
               earlyoomEnabled: true
@@ -181144,15 +181184,15 @@ components:
         setTxnTableWaitCountFlag:
           type: boolean
         sleepAfterMasterRestartMillis:
-          description: "Wait after each master restart, in ms. When not set, YBA uses\
-            \ the value stored with the universe, or the runtime config when none\
-            \ is stored."
+          description: "Used only by upgrade tasks. Wait after each master restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         sleepAfterTServerRestartMillis:
-          description: "Wait after each tserver restart, in ms. When not set, YBA\
-            \ uses the value stored with the universe, or the runtime config when\
-            \ none is stored."
+          description: "Used only by upgrade tasks. Wait after each tserver restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         softwareUpgradeState:
@@ -181652,6 +181692,7 @@ components:
             reportInterval: 9
             preferPattern: preferPattern
             availMemoryKillKb: 5
+            sigkillOnly: true
             availMemoryTermKb: 2
             availMemoryTermPercent: 7
           perProviderConfig:
@@ -181661,6 +181702,7 @@ components:
                 reportInterval: 9
                 preferPattern: preferPattern
                 availMemoryKillKb: 5
+                sigkillOnly: true
                 availMemoryTermKb: 2
                 availMemoryTermPercent: 7
               earlyoomEnabled: true
@@ -189449,15 +189491,15 @@ components:
         setTxnTableWaitCountFlag:
           type: boolean
         sleepAfterMasterRestartMillis:
-          description: "Wait after each master restart, in ms. When not set, YBA uses\
-            \ the value stored with the universe, or the runtime config when none\
-            \ is stored."
+          description: "Used only by upgrade tasks. Wait after each master restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         sleepAfterTServerRestartMillis:
-          description: "Wait after each tserver restart, in ms. When not set, YBA\
-            \ uses the value stored with the universe, or the runtime config when\
-            \ none is stored."
+          description: "Used only by upgrade tasks. Wait after each tserver restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         softwareUpgradeState:
@@ -190232,6 +190274,7 @@ components:
               reportInterval: 9
               preferPattern: preferPattern
               availMemoryKillKb: 5
+              sigkillOnly: true
               availMemoryTermKb: 2
               availMemoryTermPercent: 7
             perProviderConfig:
@@ -190241,6 +190284,7 @@ components:
                   reportInterval: 9
                   preferPattern: preferPattern
                   availMemoryKillKb: 5
+                  sigkillOnly: true
                   availMemoryTermKb: 2
                   availMemoryTermPercent: 7
                 earlyoomEnabled: true
@@ -197879,6 +197923,7 @@ components:
           previousTaskUUID: 046b6c7f-0b8a-43b9-b35d-6489e6daee91
           isSoftwareRollbackAllowed: true
         platformVersion: platformVersion
+        postgresPssCollected: true
         name: name
         rollMaxBatchSize:
           primaryBatchSize: 6
@@ -197918,6 +197963,10 @@ components:
           description: YugabyteDB Anywhere platform software version for this YBA
             instance
           type: string
+        postgresPssCollected:
+          description: YbaApi Internal. Whether the health check collects PSS for
+            the postgres processes of this universe
+          type: boolean
         pricePerHour:
           description: Price
           format: double
@@ -198238,15 +198287,15 @@ components:
           description: YbaApi Internal. Run only prechecks during task run
           type: boolean
         sleepAfterMasterRestartMillis:
-          description: "Wait after each master restart, in ms. When not set, YBA uses\
-            \ the value stored with the universe, or the runtime config when none\
-            \ is stored."
+          description: "Used only by upgrade tasks. Wait after each master restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         sleepAfterTServerRestartMillis:
-          description: "Wait after each tserver restart, in ms. When not set, YBA\
-            \ uses the value stored with the universe, or the runtime config when\
-            \ none is stored."
+          description: "Used only by upgrade tasks. Wait after each tserver restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         sourceXClusterConfigs:
@@ -198321,6 +198370,7 @@ components:
             reportInterval: 9
             preferPattern: preferPattern
             availMemoryKillKb: 5
+            sigkillOnly: true
             availMemoryTermKb: 2
             availMemoryTermPercent: 7
           perProviderConfig:
@@ -198330,6 +198380,7 @@ components:
                 reportInterval: 9
                 preferPattern: preferPattern
                 availMemoryKillKb: 5
+                sigkillOnly: true
                 availMemoryTermKb: 2
                 availMemoryTermPercent: 7
               earlyoomEnabled: true
@@ -206123,15 +206174,15 @@ components:
             rolling upgrade
           type: boolean
         sleepAfterMasterRestartMillis:
-          description: "Wait after each master restart, in ms. When not set, YBA uses\
-            \ the value stored with the universe, or the runtime config when none\
-            \ is stored."
+          description: "Used only by upgrade tasks. Wait after each master restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         sleepAfterTServerRestartMillis:
-          description: "Wait after each tserver restart, in ms. When not set, YBA\
-            \ uses the value stored with the universe, or the runtime config when\
-            \ none is stored."
+          description: "Used only by upgrade tasks. Wait after each tserver restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         softwareUpgradeState:
@@ -208117,6 +208168,7 @@ components:
             reportInterval: 9
             preferPattern: preferPattern
             availMemoryKillKb: 5
+            sigkillOnly: true
             availMemoryTermKb: 2
             availMemoryTermPercent: 7
           perProviderConfig:
@@ -208126,6 +208178,7 @@ components:
                 reportInterval: 9
                 preferPattern: preferPattern
                 availMemoryKillKb: 5
+                sigkillOnly: true
                 availMemoryTermKb: 2
                 availMemoryTermPercent: 7
               earlyoomEnabled: true
@@ -215964,15 +216017,15 @@ components:
             rolling upgrade
           type: boolean
         sleepAfterMasterRestartMillis:
-          description: "Wait after each master restart, in ms. When not set, YBA uses\
-            \ the value stored with the universe, or the runtime config when none\
-            \ is stored."
+          description: "Used only by upgrade tasks. Wait after each master restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         sleepAfterTServerRestartMillis:
-          description: "Wait after each tserver restart, in ms. When not set, YBA\
-            \ uses the value stored with the universe, or the runtime config when\
-            \ none is stored."
+          description: "Used only by upgrade tasks. Wait after each tserver restart,\
+            \ in ms. When not set, YBA uses the value stored with the universe, or\
+            \ the runtime config when none is stored."
           format: int32
           type: integer
         softwareUpgradeState:

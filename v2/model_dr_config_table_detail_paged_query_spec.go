@@ -54,6 +54,14 @@ func (o DrConfigTableDetailPagedQuerySpec) MarshalJSON() ([]byte, error) {
 
 func (o DrConfigTableDetailPagedQuerySpec) ToMap() (map[string]interface{}, error) {
 	toSerialize := map[string]interface{}{}
+	serializedPaginationSpec, errPaginationSpec := json.Marshal(o.PaginationSpec)
+	if errPaginationSpec != nil {
+		return map[string]interface{}{}, errPaginationSpec
+	}
+	errPaginationSpec = json.Unmarshal([]byte(serializedPaginationSpec), &toSerialize)
+	if errPaginationSpec != nil {
+		return map[string]interface{}{}, errPaginationSpec
+	}
 	return toSerialize, nil
 }
 

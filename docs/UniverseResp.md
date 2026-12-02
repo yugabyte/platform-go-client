@@ -12,6 +12,7 @@ Name | Type | Description | Notes
 **Name** | Pointer to **string** | Universe name | [optional] 
 **NodeExporterSidecarScraped** | Pointer to **bool** | YbaApi Internal. Whether YBA scrapes the node_exporter sidecar on this Kubernetes universe | [optional] 
 **PlatformVersion** | Pointer to **string** | YugabyteDB Anywhere platform software version for this YBA instance | [optional] 
+**PostgresPssCollected** | Pointer to **bool** | YbaApi Internal. Whether the health check collects PSS for the postgres processes of this universe | [optional] 
 **PricePerHour** | Pointer to **float64** | Price | [optional] 
 **Resources** | Pointer to [**UniverseResourceDetails**](UniverseResourceDetails.md) |  | [optional] 
 **ResourcesPerProvider** | Pointer to [**map[string]UniverseResourceDetails**](UniverseResourceDetails.md) | WARNING: This is a preview API that could change.  Universe resource details per provider | [optional] 
@@ -241,6 +242,31 @@ SetPlatformVersion sets PlatformVersion field to given value.
 `func (o *UniverseResp) HasPlatformVersion() bool`
 
 HasPlatformVersion returns a boolean if a field has been set.
+
+### GetPostgresPssCollected
+
+`func (o *UniverseResp) GetPostgresPssCollected() bool`
+
+GetPostgresPssCollected returns the PostgresPssCollected field if non-nil, zero value otherwise.
+
+### GetPostgresPssCollectedOk
+
+`func (o *UniverseResp) GetPostgresPssCollectedOk() (*bool, bool)`
+
+GetPostgresPssCollectedOk returns a tuple with the PostgresPssCollected field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetPostgresPssCollected
+
+`func (o *UniverseResp) SetPostgresPssCollected(v bool)`
+
+SetPostgresPssCollected sets PostgresPssCollected field to given value.
+
+### HasPostgresPssCollected
+
+`func (o *UniverseResp) HasPostgresPssCollected() bool`
+
+HasPostgresPssCollected returns a boolean if a field has been set.
 
 ### GetPricePerHour
 
